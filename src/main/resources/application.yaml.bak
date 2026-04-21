@@ -1,0 +1,26 @@
+logging:
+  level:
+    root: INFO
+    org.springframework.web: DEBUG
+    org.example: DEBUG
+  file:
+    name: logs/app.log
+  logback:
+    rollingpolicy:
+      max-file-size: 1MB
+      total-size-cap: 10MB
+      max-history: 10
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+    file: "%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
+server:
+  port: 9090
+
+spring:
+  application:
+    name: sb-log
+  main:
+    banner-mode: off
+  output:
+    ansi:
+      enabled: ALWAYS
